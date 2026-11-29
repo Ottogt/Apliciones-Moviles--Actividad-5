@@ -1,0 +1,81 @@
+@page {
+  size: A4;
+  margin: 16mm 14mm 16mm 14mm;
+}
+
+html,
+body {
+  font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 11pt;
+  line-height: 1.45;
+  color: #1c2b26;
+}
+
+h1 {
+  font-size: 18pt;
+  page-break-after: avoid;
+  margin-bottom: 8pt;
+}
+
+h2 {
+  font-size: 14pt;
+  page-break-after: avoid;
+  margin-top: 18pt;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 4pt;
+}
+
+h3 {
+  font-size: 12pt;
+  page-break-after: avoid;
+}
+
+p,
+li {
+  orphans: 3;
+  widows: 3;
+}
+
+pre,
+code {
+  font-family: Menlo, Consolas, monospace;
+  font-size: 8.5pt;
+}
+
+pre {
+  background: #f4f6f5;
+  border: 1px solid #d0d7d3;
+  border-radius: 6px;
+  padding: 10px 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  page-break-inside: avoid;
+}
+
+img {
+  max-width: 70%;
+  height: auto;
+  display: block;
+  margin: 10px auto 16px;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  page-break-inside: avoid;
+  font-size: 10pt;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 6px 8px;
+  text-align: left;
+}
+
+.page-break {
+  page-break-before: always;
+}

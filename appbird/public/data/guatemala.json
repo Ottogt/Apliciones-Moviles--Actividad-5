@@ -1,0 +1,152 @@
+{
+  "numRecordings": "12",
+  "numSpecies": "10",
+  "page": 1,
+  "numPages": 1,
+  "recordings": [
+    {
+      "id": "482193",
+      "gen": "Trogon",
+      "sp": "elegans",
+      "en": "Elegant Trogon",
+      "rec": "John van Dort",
+      "cnt": "Guatemala",
+      "loc": "Antigua Guatemala, Sacatepéquez",
+      "file": "https://xeno-canto.org/482193/download",
+      "img": "/birds/482193.jpg",
+      "type": "song"
+    },
+    {
+      "id": "551204",
+      "gen": "Momotus",
+      "sp": "lessonii",
+      "en": "Lesson's Motmot",
+      "rec": "Peter Boesman",
+      "cnt": "Guatemala",
+      "loc": "Tikal National Park, Petén",
+      "file": "https://xeno-canto.org/551204/download",
+      "img": "/birds/551204.jpg",
+      "type": "call"
+    },
+    {
+      "id": "390112",
+      "gen": "Ramphastos",
+      "sp": "sulfuratus",
+      "en": "Keel-billed Toucan",
+      "rec": "Jerome Fischer",
+      "cnt": "Guatemala",
+      "loc": "Biotopo del Quetzal, Baja Verapaz",
+      "file": "https://xeno-canto.org/390112/download",
+      "img": "/birds/390112.jpg",
+      "type": "call"
+    },
+    {
+      "id": "612887",
+      "gen": "Pharomachrus",
+      "sp": "mocinno",
+      "en": "Resplendent Quetzal",
+      "rec": "Fernando González-García",
+      "cnt": "Guatemala",
+      "loc": "Volcán Atitlán, Sololá",
+      "file": "https://xeno-canto.org/612887/download",
+      "img": "/birds/612887.jpg",
+      "type": "song"
+    },
+    {
+      "id": "445901",
+      "gen": "Cyanocorax",
+      "sp": "melanocyaneus",
+      "en": "Bushy-crested Jay",
+      "rec": "Oliver Komar",
+      "cnt": "Guatemala",
+      "loc": "Cerro San Gil, Izabal",
+      "file": "https://xeno-canto.org/445901/download",
+      "img": "/birds/445901.jpg",
+      "type": "call"
+    },
+    {
+      "id": "503778",
+      "gen": "Thryothorus",
+      "sp": "modestus",
+      "en": "Cabanis's Wren",
+      "rec": "Knut Eisermann",
+      "cnt": "Guatemala",
+      "loc": "Finca El Pilar, Antigua",
+      "file": "https://xeno-canto.org/503778/download",
+      "img": "/birds/503778.jpg",
+      "type": "song"
+    },
+    {
+      "id": "478220",
+      "gen": "Basileuterus",
+      "sp": "delattrii",
+      "en": "Chestnut-capped Warbler",
+      "rec": "John van Dort",
+      "cnt": "Guatemala",
+      "loc": "Los Tarrales, Suchitepéquez",
+      "file": "https://xeno-canto.org/478220/download",
+      "img": "/birds/478220.jpg",
+      "type": "song"
+    },
+    {
+      "id": "529441",
+      "gen": "Aulacorhynchus",
+      "sp": "prasinus",
+      "en": "Northern Emerald-Toucanet",
+      "rec": "Peter Boesman",
+      "cnt": "Guatemala",
+      "loc": "Purulhá, Baja Verapaz",
+      "file": "https://xeno-canto.org/529441/download",
+      "img": "/birds/529441.jpg",
+      "type": "call"
+    },
+    {
+      "id": "401556",
+      "gen": "Psarocolius",
+      "sp": "montezuma",
+      "en": "Montezuma Oropendola",
+      "rec": "Jerome Fischer",
+      "cnt": "Guatemala",
+      "loc": "Laguna Lachuá, Alta Verapaz",
+      "file": "https://xeno-canto.org/401556/download",
+      "img": "/birds/401556.jpg",
+      "type": "song"
+    },
+    {
+      "id": "567812",
+      "gen": "Campylorhynchus",
+      "sp": "zonatus",
+      "en": "Band-backed Wren",
+      "rec": "Oliver Komar",
+      "cnt": "Guatemala",
+      "loc": "Flores, Petén",
+      "file": "https://xeno-canto.org/567812/download",
+      "img": "/birds/567812.jpg",
+      "type": "song"
+    },
+    {
+      "id": "488901",
+      "gen": "Melanerpes",
+      "sp": "formicivorus",
+      "en": "Acorn Woodpecker",
+      "rec": "Knut Eisermann",
+      "cnt": "Guatemala",
+      "loc": "Chichicastenango, Quiché",
+      "file": "https://xeno-canto.org/488901/download",
+      "img": "/birds/488901.jpg",
+      "type": "call"
+    },
+    {
+      "id": "533210",
+      "gen": "Saltator",
+      "sp": "atriceps",
+      "en": "Black-headed Saltator",
+      "rec": "Fernando González-García",
+      "cnt": "Guatemala",
+      "loc": "Puerto Barrios, Izabal",
+      "file": "https://xeno-canto.org/533210/download",
+      "img": "/birds/533210.jpg",
+      "type": "song"
+    }
+  ]
+}
